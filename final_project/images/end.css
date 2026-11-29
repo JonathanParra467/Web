@@ -1,37 +1,33 @@
 :root{
     --background: black;
-    --border-color: rgb(206, 137, 10);
-    --border-radius-color: rgb(227, 184, 9);
+    --border-color: darkorange;
+    --border-radius: yellow;
 
 }
+
+img{
+    max-width: 500px; max-height: 500px;
+    padding: 12px;
+    border: 8px solid var(--border-color);
+    border-radius: 10px;
+    
+}
+
 
 p, h1, h2 {
+    background-color: var(--border-color);
+    font-family:'Times New Roman', Times, serif ;
     text-align: center;
     font-size: xx-large;
-    background-color: var(--border-color);
-    border-radius: 15px solid var(--border-radius-color);
-    font-family: 'Times New Roman', Times, serif;
-    padding: 20px;
-    margin:10px;
-}
 
-img {
-    max-width: 620px; max-height: 620px;
-    padding: 10px;
-    border: 15px solid var(--border-color);
-    border-radius: 15px var(--border-radius-color);
-    margin: 15px;
-    
 }
 
 body {
     background-color: var(--background);
 
 }
-
-.photos {
+.container {
     display: flex;
     flex-direction: row;
-    align-items: center;
-
+    gap: 20px;
 }

@@ -21,7 +21,7 @@ img {
     border: 8px solid var(--border-color);
     border-radius: 10px;
     
-    
+
 }
 
 body {
@@ -29,10 +29,10 @@ body {
 
 }
 
-.container {
+.images {
     display: flex;
     flex-direction: row;
-    
+    align-items: center;
 }
 
 li {
