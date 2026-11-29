@@ -5,12 +5,12 @@
 
 }
 
-img{
-    max-width: 500px; max-height: 500px;
+img {
     padding: 12px;
     border: 8px solid var(--border-color);
     border-radius: 10px;
-    
+    align-items: center;
+
 }
 
 
@@ -19,16 +19,18 @@ p, h1, h2 {
     font-family:'Times New Roman', Times, serif ;
     text-align: center;
     font-size: xx-large;
-
+    
 }
 
 body {
     background-color: var(--background);
 
 }
-.container {
+
+.photo {
+    max-width: 350px; max-height: 350px;
     display: flex;
     flex-direction: row;
     gap: 20px;
-    padding: 20px;
+
 }
