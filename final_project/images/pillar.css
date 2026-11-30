@@ -2,7 +2,7 @@
     --background: black;
     --border-color: darkorange;
     --border-radius: yellow;
-
+    --font-family: 'Times New Roman', Times, serif;
 }
 
 img {
@@ -10,13 +10,14 @@ img {
     border: 8px solid var(--border-color);
     border-radius: 10px;
     align-items: center;
-
+    margin: 40px;
+    
 }
 
 
 p, h1, h2 {
     background-color: var(--border-color);
-    font-family:'Times New Roman', Times, serif ;
+    font-family: var(--font-family);
     text-align: center;
     font-size: xx-large;
     
@@ -27,10 +28,24 @@ body {
 
 }
 
-.photo {
-    max-width: 350px; max-height: 350px;
+.container {
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    align-items: center;
+}
+
+.container img{
+    min-width: 300px; max-width: 500px;
+    min-height: 300px; max-height: 500px;
+    padding: 12px;
+    border: 20px solid var(--border-color);
+    border-radius: 8px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: var(--border-color);
+    text-align: center;
 
 }

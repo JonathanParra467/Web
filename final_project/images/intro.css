@@ -1,8 +1,8 @@
 :root{
     --background: black;
-    --border-color: rgb(206, 137, 10);
+    --border-color: darkorange;
     --border-radius-color: rgb(227, 184, 9);
-
+    --font-family: 'Times New Roman', Times, serif;
 }
 
 p, h1 {
@@ -10,7 +10,7 @@ p, h1 {
     font-size: xx-large;
     background-color: var(--border-color);
     border-radius: 15px solid var(--border-radius-color);
-    font-family: 'Times New Roman', Times, serif;
+    font-family: var(--font-family);
     padding: 30px;
     margin: 20px;
 }
@@ -21,7 +21,7 @@ img {
     border: 15px solid var(--border-color);
     border-radius: 19px;
     display: flex;
-
+    cursor: pointer;
 }
 
 .container {
@@ -34,4 +34,10 @@ img {
 body {
     background-color: var(--background);
     
+}
+
+footer {
+    background-color: var(--border-color);
+    text-align: center;
+
 }
