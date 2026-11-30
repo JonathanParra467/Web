@@ -37,5 +37,5 @@ body {
 footer {
     background-color: var(--border-color);
     text-align: center;
-    
+    font-size: large;
 }
