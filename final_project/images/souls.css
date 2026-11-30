@@ -40,3 +40,8 @@ footer {
     text-align: center;
     font-size: large;
 }
+
+nav {
+    display: flex;
+    gap: 18px;
+}

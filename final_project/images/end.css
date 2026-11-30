@@ -44,6 +44,11 @@ footer {
     font-size: large;
 }
 
+nav {
+    display: flex;
+    gap: 18px;
+}
+
 .container img {
 	-webkit-animation: rotate-scale-up 0.86s linear alternate both;
 	        animation: rotate-scale-up 0.86s linear alternate both;
